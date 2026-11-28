@@ -20,6 +20,8 @@
         one-finger-tap;
         press-and-hold;
         press-and-hold-time = <250>;
+        tap-drag;
+        tap-drag-timeout-ms = <300>;
         two-finger-tap;
         three-finger-swipe;
         three-finger-swipe-invert-x;
@@ -34,9 +36,13 @@
         bottom-beta = <5>;
         stationary-threshold = <5>;
 
+        /* Preserve fractional low-speed motion for smoother precision. */
+        low-speed-gain-percent = <220>;
+        low-speed-threshold = <6>;
+
         low-power;
-        low-power-idle-timeout-s = <5>;
-        low-power-lp1-timeout-s = <120>;
+        low-power-idle-timeout-s = <30>;
+        low-power-lp1-timeout-s = <180>;
         low-power-lp1-report-rate-ms = <80>;
         low-power-lp2-report-rate-ms = <640>;
 
