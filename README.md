@@ -1,6 +1,8 @@
 
 # Temper custom split ergo keyboard software
 
+[FunkeeB website](https://funkeeb.awake-gem-8678.chatgpt.site/)
+
 Based on [temper](https://github.com/raeedcho/temper), which is itself a
 continuation of [chocofi](https://github.com/pashutk/chocofi/).
 

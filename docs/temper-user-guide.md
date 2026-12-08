@@ -10,7 +10,7 @@ you need. Examples include changing tap/hold timing such as `tapping-term-ms`,
 editing custom hold-tap behaviors, or making repository-level changes to
 combos, macros and firmware configuration.
 
-This guide is adapted from the [FunkeeB user guide](https://funkeeb.vercel.app/?guide=user)
+This guide is adapted from the [FunkeeB user guide](https://funkeeb.awake-gem-8678.chatgpt.site/)
 and updated for the `finestedm/temper-zmkstudio` repository.
 
 ![FunkeeB Temper split keyboard](assets/temper-guide/temper-overview.jpg)
