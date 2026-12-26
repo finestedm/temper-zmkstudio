@@ -22,6 +22,16 @@ files can be adjusted in CAD or exported to STL/3MF for printing. The folder's
 README also lists the required fasteners and connector heights and explains how
 to wire the TPS43 to the five-pin display socket.
 
+## Keymap diagrams
+
+- [Main · 10 layers](docs/temper-main.png) · [main source](config/temper.keymap)
+- [Personal · 8 layers](docs/temper-personal.png) · [private branch source](https://github.com/finestedm/temper-zmkstudio/blob/d7fad12ff11fdb3e550cae3a429c181ccbce29c4/config/temper.keymap)
+
+On Main, hold the left thumb **Tab** to activate Media. Press **N**, **M**,
+**comma** or **period** to select Bluetooth profile 0, 1, 2 or 3 respectively.
+To clear a pairing, hold **Tab** first, then hold **F** (Shift) and tap the
+profile key. Forget the keyboard on that device before pairing again.
+
 ## Configuring the keymap
 
 The active [`config/temper.keymap`](config/temper.keymap) is plain ZMK
