@@ -116,6 +116,13 @@
             bindings = <&none>, <&to 9>;
         };
 
+        bt_clear_all: bt_clear_all {
+            compatible = "zmk,behavior-tap-dance";
+            #binding-cells = <0>;
+            tapping-term-ms = <300>;
+            bindings = <&none>, <&bt BT_CLR_ALL>;
+        };
+
         bt_0: bt_0 {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
@@ -309,7 +316,7 @@ keymap {
             bindings = <
 &bootloader      &to_tap          &to_extra        &to_base         &none              &rgb_ug RGB_EFF  &rgb_ug RGB_HUI  &rgb_ug RGB_SAI  &rgb_ug RGB_BRI  &rgb_ug RGB_TOG
 &kp LGUI         &kp LALT         &kp LCTRL        &kp LSHFT        &none              &kp C_PREV       &kp C_VOL_DN     &kp C_VOL_UP     &kp C_NEXT       &ext_power EP_TOG
-&none            &kp RALT         &to_fun          &to_media        &none              &bt_0            &bt_1            &bt_2            &bt_3            &out_tog
+&none            &kp RALT         &to_fun          &to_media        &bt_clear_all      &bt_0            &bt_1            &bt_2            &bt_3            &out_tog
                                     &none            &none            &none              &kp C_STOP        &kp C_PP          &kp C_MUTE
             >;
         };

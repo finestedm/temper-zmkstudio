@@ -96,6 +96,21 @@ The current Tap layer contains only plain key presses and no layer-return
 binding. If it is selected persistently, restart the keyboard to return to the
 default Base layer. This is an existing limitation of the stock keymap.
 
+## Bluetooth pairings
+
+On the [Main layout](temper-main.png), hold the left thumb **Tab** key to
+activate **Media**. Keep it held while using these shortcuts.
+
+| Action | Keys on Media |
+| --- | --- |
+| Select profile 0, 1, 2 or 3 | Press `N`, `M`, `,` or `.` respectively |
+| Clear one pairing | Hold `F` (Shift) and press the corresponding profile key |
+| Clear **all** host pairings | Double-tap `B` within 300 ms. A single tap does nothing. |
+
+After clearing all pairings, the keyboard selects profile 0. Remove the old
+Temper entry from the Bluetooth settings of each device you want to reconnect,
+then pair again. Your ZMK Studio key assignments are preserved.
+
 ## Advanced alternative: Nick Coutsos editor and custom firmware
 
 This method saves the configuration in GitHub and produces new UF2 firmware
@@ -175,7 +190,21 @@ The bootloader action is source-specific, so it resets the half on which `Q` or
 `P` is physically pressed. The right half must be paired and connected to the
 left half for its shortcut to be processed.
 
-If the keyboard shortcut is unavailable, switch off or disconnect the battery
+### Using the recessed reset button
+
+Find the small reset hole on the underside of the half you want to restart.
+Insert a thin pin or a straightened paper clip gently until you feel the
+button click. Press once to restart that half. This keeps Bluetooth pairings
+and ZMK Studio settings.
+
+To enter the bootloader, connect that half over USB and press the recessed
+button twice in quick succession. The `NICENANO` drive should appear.
+
+<!-- Add a photo of the reset hole on the underside here. -->
+
+### Alternative for an exposed controller
+
+If the reset button and shortcut are unavailable, switch off or disconnect the battery
 and briefly short the controller's `GND` and `RST` pins twice in quick
 succession with a conductive object. The red LED should flash and the computer
 should show a `NICENANO` drive.

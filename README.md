@@ -32,6 +32,10 @@ On Main, hold the left thumb **Tab** to activate Media. Press **N**, **M**,
 To clear a pairing, hold **Tab** first, then hold **F** (Shift) and tap the
 profile key. Forget the keyboard on that device before pairing again.
 
+To **clear all Bluetooth pairings**, hold **Tab** and double-tap **B** within
+300 ms. The keyboard returns to profile 0. See the [Bluetooth and reset
+instructions](docs/temper-user-guide.md#bluetooth-pairings).
+
 ## Configuring the keymap
 
 The active [`config/temper.keymap`](config/temper.keymap) is plain ZMK
